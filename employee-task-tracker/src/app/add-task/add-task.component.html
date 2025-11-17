@@ -1,0 +1,19 @@
+<h2>Add Task</h2>
+
+<form (ngSubmit)="submittask()">
+
+  <label>Employee Id</label>
+  <input type="number" [(ngModel)]="model.employeeId" name="employeeId">
+
+  <label>Title</label>
+  <input type="text" [(ngModel)]="model.title" name="title">
+
+  <label>Status</label>
+  <select [(ngModel)]="model.status" name="status">
+      <option value="Pending">Pending</option>
+      <option value="Completed">Completed</option>
+  </select>
+
+  <button type="submit">Add Task</button>
+
+</form>
